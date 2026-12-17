@@ -12,7 +12,7 @@ my $builder = Module::Build->new(
     },
     dist_abstract      => 'Yote',
     create_makefile_pl => 'traditional',
-    license            => 'perl',
+    license            => 'artistic_2',
     module_name        => 'Yote::SQLObjectStore',
     release_status     => 'stable',
     test_files         => [ 't/object_store_sqlite.t',
